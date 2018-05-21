@@ -25,3 +25,10 @@ Please be mindful of the possibility that your reviewer might not be on the same
 ## Advisory PRs
 
 You can issue a PR against your work any time you like.  PRs are a good tool for getting input on your work before you are ready to merge.  If you are doing this, just make sure your PR is marked `WIP` in the title: `[WIP] the thing I'm working on`.  You can also label the PR with `WIP` (make the label if it doesn't already exist on the repo). 
+
+## Reviewing
+
+* Make sure all the acceptance criteria are complete. 
+* Don't approve a PR if there aren't any obvious acceptance criteria 
+  * These can take many forms–checklists/bullet points are great, but it could also be a set of Given/When/Then statements (gherkin), or a narrative description. 
+* Feel free to ask for help in the initial review.  Don't ask the originator, though (see above). 
