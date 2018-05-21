@@ -1,6 +1,6 @@
 ## Notes on PRs and managing merges
 
-### Kill all your darlings (with apologies to William Faulkner) 
+### Kill all your darlings (paraphrasing William Faulkner for the digital age) 
 
 **You own your issues, ticket and PRs.** It's your job to:
 
