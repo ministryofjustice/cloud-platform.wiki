@@ -1,5 +1,7 @@
 ## Notes on PRs and managing merges
 
+### Kill all your darlings (with apologies to William Faulkner) 
+
 **You own your issues, ticket and PRs.** It's your job to:
 
   * Get your PR reviewed and merged.  It's OK to have a finished issued sitting in `In progress` for a little while.  However, it shouldn't be the norm; most of the time (read '80% of your issues or more') should be reviewed, merged and moved to `Done` before you start a new ticket/issue.
