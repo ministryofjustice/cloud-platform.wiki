@@ -1,0 +1,14 @@
+## Notes on PRs and managing merges
+
+**You own your issues, ticket and PRs.** It's your job to:
+
+  * Get your PR reviewed and merged.  It's OK to have a finished issued sitting in `In progress` for a little while.  However, it shouldn't be the norm; most of the time (read '80% of your issues or more') should be reviewed, merged and moved to `Done` before you start a new ticket/issue.
+  * Make sure all the acceptance criteria are complete before you ask someone for a formal review.  If you aren't sure, raise a `WIP` PR and ask someone to look at it.
+  * Make sure the ticket/issue has acceptance criteria before starting it.  If it doesn't, then don't start it–push it back to your DM/PM.  
+    * You can write your own criteria.  This is particularly relevant if you have started the ticket/issue, yourself.  
+    * However, if you didn't raise the ticket and it is missing some or all of its criteria and you know what these should be, don't hesitate to add them in.  If you do, make sure the original owner of the ticket is aware and agrees with your assessment before you start.
+  * Connect your PRs to their associated issue(s) so waffle puts them together on the board - put `connects to <issue number or URI>` at the **TOP** of the PR description.  You can also put `closes <issue number or URI>` if you want github to automatically mark the issue as done when the PR is merged.  Use `closes` cautiously, not all PRs **close** the issue they were raised against. 
+ 
+## Advisory PRs
+
+You can issue a PR against your work any time you like.  PRs are a good tool for getting input on your work before you are ready to merge.  If you are doing this, just make sure your PR is marked `WIP` in the title: `[WIP] the thing I'm working on`.  You can also label the PR with `WIP` (make the label if it doesn't already exist on the repo). 
