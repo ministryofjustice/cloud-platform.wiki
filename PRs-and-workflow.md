@@ -12,8 +12,14 @@
     * Feel free to pair/discuss comments and observations with them **after** they've made their initial review your PR.  Leave them to it until then.
  * Merge your branch ASAP after approval.
  * Delete your branch after merge. 
- * Move your ticket to `Done`.  
- 
+ * Move your ticket to `Done`.
+
+## Dealing with the review
+
+You can either fix the issues as requested or try to convince the reviewer to change their position.  It is best to do this via comments on the PR so we have history for the decision in the future.  However, if the issue is complex, it is probably best to discuss it with them and only note the salient points in the history.  
+
+Please be mindful of the possibility that your reviewer might not be on the same level as yourself - don't accidentally browbeat someone into accepting your view of things. 
+
 ## Advisory PRs
 
 You can issue a PR against your work any time you like.  PRs are a good tool for getting input on your work before you are ready to merge.  If you are doing this, just make sure your PR is marked `WIP` in the title: `[WIP] the thing I'm working on`.  You can also label the PR with `WIP` (make the label if it doesn't already exist on the repo). 
