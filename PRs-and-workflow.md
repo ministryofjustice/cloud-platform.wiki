@@ -9,7 +9,7 @@
     * However, if you didn't raise the ticket and it is missing some or all of its criteria and you know what these should be, don't hesitate to add them in.  If you do, make sure the original owner of the ticket is aware and agrees with your assessment before you start.
   * Connect your PRs to their associated issue(s) so waffle puts them together on the board - put `connects to <issue number or URI>` at the **TOP** of the PR description.  You can also put `closes <issue number or URI>` if you want github to automatically mark the issue as done when the PR is merged.  Use `closes` cautiously, not all PRs **close** the issue they were raised against. 
   * **Leave whoever is reviewing your PR alone to make their own assessment.** A PR review is a chance to get an objective assessment based on the strengths and weaknesses of your work. If you pair with the reviewer there is a risk your perspective will colour theirs.  
-  * Feel free to pair/discuss comments and observations with them **after** they've made their initial review your PR.  Leave them to it until then. 
+    * Feel free to pair/discuss comments and observations with them **after** they've made their initial review your PR.  Leave them to it until then. 
  
 ## Advisory PRs
 
