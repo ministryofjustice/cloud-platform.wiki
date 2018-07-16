@@ -1,5 +1,5 @@
 ## Review a Pull Request
-i
+
 There are a number of different ways to do this.  However, this is the
 way we want it done in Platform:
 
