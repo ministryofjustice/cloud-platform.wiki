@@ -45,9 +45,9 @@ way we want it done in Platform:
 
 ## Commit Messages
 
-There is something of a (simple) art to getting these right. (Chris Beam
+There is something of a (simple) art to getting these right. [Chris Beam
 has a great blog post on how to write
-them)[https://chris.beams.io/posts/git-commit/].  The TL;DR version is:
+them](https://chris.beams.io/posts/git-commit/).  The TL;DR version is:
 
 1. Separate subject from body with a blank line
 1. Limit the subject line to 50 characters
