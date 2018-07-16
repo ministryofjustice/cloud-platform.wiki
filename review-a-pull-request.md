@@ -43,3 +43,17 @@ way we want it done in Platform:
     * If the code works, is clear and conforms to standards of style and
       consistency don't spend a lot of time asking for changes.
 
+## Commit Messages
+
+There is something of a (simple) art to getting these right. (Chris Beam
+has a great blog post on how to write
+them)[https://chris.beams.io/posts/git-commit/].  The TL;DR version is:
+
+1. Separate subject from body with a blank line
+1. Limit the subject line to 50 characters
+1. Capitalize the subject line
+1. Do not end the subject line with a period
+1. Use the imperative mood in the subject line
+1. Wrap the body at 72 characters
+1. Use the body to explain what and why vs. how
+
