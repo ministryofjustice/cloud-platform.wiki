@@ -1,5 +1,5 @@
 ## Review a Pull Request
-
+i
 There are a number of different ways to do this.  However, this is the
 way we want it done in Platform:
 
@@ -35,7 +35,7 @@ way we want it done in Platform:
       ask if they can skip it, ask them to open an issue to fix it
       later.
 1. Give kudos for the good things you see in a PR as well.
-    * A :+1: or encoraging remark on something well done goes a long
+    * A :+1: or encouraging remark on something well done goes a long
       way.
 1. Don't sweat the implementation details.
     * If the code works, is clear and conforms to standards of style and
